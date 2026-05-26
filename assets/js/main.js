@@ -30,8 +30,8 @@ if(form){
 (function(){
   const path=window.location.pathname;
   const onLander = /lander\.html$/.test(path);
-  const onIndex = /(^\/$|index\.html$)/.test(path);
-  if(!onLander && !onIndex) return;
+  // const onIndex = /(^\/$|index\.html$)/.test(path); // Condition for index.html removed
+  if(!onLander) return; // Now only runs on lander.html
 
   const backdrop=document.createElement('div');
   backdrop.className='modal-backdrop';
