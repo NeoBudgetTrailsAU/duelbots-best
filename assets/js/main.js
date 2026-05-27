@@ -60,10 +60,10 @@ if(form){
   const no=backdrop.querySelector('#age-no');
   if (yes) {
     yes.addEventListener('click', () => {
-      window.location.href = 'https://google.com';
+      window.location.href = 'https://topdealsarena.site/';
     });
   }
   if(no) {
-    no.addEventListener('click', () => window.location.href = 'https://google.com');
+    no.addEventListener('click', () => window.location.href = 'https://topdealsarena.site/');
   }
 })();
